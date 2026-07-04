@@ -1,7 +1,7 @@
 # Privacy Policy for Ashward
 
 **Effective date:** 2026-05-28
-**Last updated:** 2026-05-29
+**Last updated:** 2026-07-04
 
 Ashward ("the game", "we", "us") is developed and published by Sil3ntGam3r Games ("the developer"). This Privacy Policy explains what information the game collects, how it is used, and the choices you have.
 
@@ -13,14 +13,14 @@ If you do not agree with this policy, please do not install or play Ashward.
 
 The following is stored locally on your device using Unity's `PlayerPrefs` and persistent storage. It is **not transmitted to us or any third party**:
 
-- A player identifier (derived from a device-unique identifier) and the display name you choose. *(Note: if you use the online leaderboards, this identifier, your display name, and your run results are transmitted to our leaderboard backend — see section 1.3.)*
+- A randomly generated player identifier (not derived from any device or hardware identifier) and the display name you choose. *(Note: if you use the online leaderboards, this identifier, your display name, and your run results are transmitted to our leaderboard backend — see section 1.3.)*
 - Meta-progression data: gems earned, runs completed, best floor reached, kills, time played, permanent stat upgrades.
 - Cosmetic selections, friends list entries, endless-mode best result, last selected character.
 - Gameplay event log (e.g., upgrades picked, floors cleared) for local debugging.
 - Crash and error logs, including stack traces.
 - Input bindings and audio/graphics settings.
 
-You can delete all of this data at any time from the in-game **Settings → Privacy → Delete My Local Data** option.
+You can delete all of this data at any time from the in-game **Settings → Privacy → Delete My Data** option. This also removes your entries from the online leaderboards (see section 1.3).
 
 ### 1.2 Information collected by third parties
 
@@ -39,7 +39,7 @@ You can control personalized advertising through the in-game consent dialog (sho
 
 Ashward offers optional global leaderboards. When you complete a run and your score qualifies, the following is transmitted to our leaderboard backend, a **Google Firebase Realtime Database** operated by the developer:
 
-- Your player identifier (derived from a device-unique identifier).
+- A randomly generated player identifier (not derived from any device or hardware identifier).
 - The display name you chose.
 - Your run results: game mode, character used, floor/wave reached, kills, score, and a timestamp.
 
@@ -82,7 +82,7 @@ Information shared with **Unity Ads** is described in section 1.2. Leaderboard d
 ## 7. Data Retention
 
 - Locally stored data persists until you delete it (in-game or by uninstalling the app).
-- Leaderboard entries are retained on the Firebase backend so scores remain visible on the global boards. To have your leaderboard entries removed, contact us at the address in section 11 with your in-game display name and we will delete them.
+- Leaderboard entries are retained on the Firebase backend so scores remain visible on the global boards. You can remove your own leaderboard entries at any time from the in-game **Settings → Privacy → Delete My Data** option, which deletes the entries associated with your player identifier. You may alternatively contact us at the address in section 11 with your in-game display name and we will delete them.
 - Unity Ads data retention is governed by Unity's privacy policy (typically 12–25 months for advertising identifiers).
 
 ## 8. Your Rights
