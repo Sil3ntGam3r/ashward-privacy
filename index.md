@@ -20,7 +20,7 @@ The following is stored locally on your device using Unity's `PlayerPrefs` and p
 - Crash and error logs, including stack traces.
 - Input bindings and audio/graphics settings.
 
-You can delete all of this data at any time from the in-game **Settings → Privacy → Delete My Data** option. This also removes your entries from the online leaderboards (see section 1.3).
+You can delete all of this data at any time from the in-game **Settings → Privacy → Delete My Data** option. This also removes your entries from the online leaderboards (see section 1.3). Step-by-step instructions: [Delete Your Data](./delete-my-data/).
 
 ### 1.2 Information collected by third parties
 
